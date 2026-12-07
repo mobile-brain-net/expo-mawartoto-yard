@@ -35,6 +35,11 @@
     "owner": "ytothemb",
     "plugins": [
       "expo-status-bar"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ae157c6c-2060-4742-b7d3-63d31b938008"
+      }
+    }
   }
 }
