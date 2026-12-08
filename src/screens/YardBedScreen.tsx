@@ -72,6 +72,9 @@ export function YardBedScreen({ navigation }: Props) {
         >
           <Text style={styles.strikeLabel}>Strike yesterday's row</Text>
         </Pressable>
+        <Pressable accessibilityRole="button" onPress={() => navigation.navigate('YardDay')} style={styles.dayLink}>
+          <Text style={styles.dayLinkLabel}>Open the day</Text>
+        </Pressable>
         <Pressable accessibilityRole="button" onPress={() => navigation.navigate('YardLog')} style={styles.logLink}>
           <Text style={styles.logLinkLabel}>Open the yard log</Text>
         </Pressable>
@@ -163,6 +166,18 @@ const styles = StyleSheet.create({
     opacity: 0.72,
   },
   strikeLabel: {
+    color: yardColors.field,
+    fontSize: 17,
+    fontWeight: '700',
+  },
+  dayLink: {
+    backgroundColor: yardColors.letter,
+    borderRadius: 16,
+    paddingVertical: 16,
+    alignItems: 'center',
+    marginBottom: 10,
+  },
+  dayLinkLabel: {
     color: yardColors.field,
     fontSize: 17,
     fontWeight: '700',

@@ -1,4 +1,5 @@
 export { groupYardDays } from './groupYardDays';
+export { renderYardDayPage } from './renderYardDayPage';
 export type { YardDayGroup } from './groupYardDays';
 export { logYardPlanting } from './logYardPlanting';
 export { RoseBed } from './RoseBed';

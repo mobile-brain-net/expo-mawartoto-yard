@@ -2,12 +2,14 @@ import { DarkTheme, NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 
 import { YardBedScreen } from '../screens/YardBedScreen';
+import { YardDayScreen } from '../screens/YardDayScreen';
 import { YardLogScreen } from '../screens/YardLogScreen';
 import { yardColors } from '../theme/yardColors';
 
 export type YardStackParamList = {
   YardBed: undefined;
   YardLog: undefined;
+  YardDay: undefined;
 };
 
 const Stack = createNativeStackNavigator<YardStackParamList>();
@@ -40,6 +42,7 @@ export function YardNavigator() {
       >
         <Stack.Screen name="YardBed" component={YardBedScreen} options={{ title: 'Mawartoto yard book' }} />
         <Stack.Screen name="YardLog" component={YardLogScreen} options={{ title: 'Yard log' }} />
+        <Stack.Screen name="YardDay" component={YardDayScreen} options={{ title: 'The day' }} />
       </Stack.Navigator>
     </NavigationContainer>
   );
